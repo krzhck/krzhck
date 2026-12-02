@@ -28,10 +28,6 @@ jobs:
           plugin_gists: yes
           plugin_isocalendar: yes
           plugin_isocalendar_duration: hal-year
-          plugin_habits: yes
-          plugin_habits_from: 1000
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
           plugin_poopmap: yes
           plugin_poopmap_token: ${{ secrets.POOPMAP_TOKEN }}
-          config_order: base.repositories, lines, languages, gists, isocalendar, habits, poopmap
+          config_order: base.repositories, lines, languages, gists, isocalendar, poopmap
